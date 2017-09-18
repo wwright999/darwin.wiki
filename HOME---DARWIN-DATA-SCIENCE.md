@@ -1,4 +1,4 @@
-Welcome to the Darwin Data Science wiki!  Darwin Data Science provides Data Science consulting services for small and medium sized businesses.  This repository was created in order to organize, catalogue, and maintain a constantly growing library of resources we have collected over the years.  Considerable effort was made to keep this collection of resources lean and mean.    
+Welcome to the Darwin Data Science wiki!  Darwin Data Science provides Data Science consulting services for businesses of all sizes.  This repository was created in order to organize, catalogue, and maintain a constantly growing library of various Data Science resources we have collected over the years.  Considerable effort was made to keep this collection of resources lean and mean.    
 
 # Learning Data Science for Free Online
 A curated collection of resources for learning Data Science online quickly and efficiently for free online using open source tools.  Intended for beginners, executives, or practitioners looking to review.           
