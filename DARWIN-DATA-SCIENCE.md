@@ -1,11 +1,10 @@
-Welcome to the Darwin Data Science wiki!  Darwin Data Science provides Data Science consulting services for businesses of all sizes.  This repository was created in order to organize, catalogue, and maintain a constantly growing library of various Data Science resources we have collected over the years.  Considerable effort was made to keep this collection of resources lean and mean.    
+Welcome to the Darwin Data Science wiki!  Darwin Data Science provides Data Science consulting services for businesses of all sizes.  This repository was created in order to organize, catalogue, and maintain a constantly growing library of Data Science resources we have collected over the years.  
 
-# Learning Data Science for Free Online
-A curated collection of resources for learning Data Science online quickly and efficiently for free online using open source tools.  Intended for beginners, executives, or practitioners looking to review.           
+# Darwin Data Science's Guide to Learning Data Science for Free Online
+A curated collection of resources for learning and practicing Data Science online quickly and efficiently for free online using open source tools.  Intended for beginners, executives, or practitioners looking to review.           
   
-### Learning Plan 
-Data Science is 
-* Language of Coins YouTube Video Link
+### Overview 
+An overview of the curriculum
 ### Data Science Fundamentals
 ### Data Science Tools
 ### Data Science Project Management
@@ -14,11 +13,13 @@ Data Science is
 ### Code Snippets
 ### Best Data Science Websites
 ### Free Data Sources
-### Practice Labs
+Links to various free online data sources to hone your Data Science skills 
+### Practicing Data Science
+Resources for practicing Data Science online
 ### Data Science Human Resources
 ### Big Data
 ### Cheatsheets
-A collection of the best data science cheetsheets
+Links to our favorite Data Science Cheatsheets
 *R
 *Python
 *Command Line
